@@ -47,32 +47,32 @@
             this.btnSavedList = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
-            //
+            // 
             // lblSearch
-            //
+            // 
             this.lblSearch.AutoSize = true;
             this.lblSearch.Location = new System.Drawing.Point(12, 15);
             this.lblSearch.Name = "lblSearch";
-            this.lblSearch.Size = new System.Drawing.Size(39, 13);
+            this.lblSearch.Size = new System.Drawing.Size(34, 13);
             this.lblSearch.TabIndex = 0;
             this.lblSearch.Text = "Хайх:";
-            //
+            // 
             // txtSearch
-            //
-            this.txtSearch.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            // 
+            this.txtSearch.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.txtSearch.Location = new System.Drawing.Point(70, 12);
             this.txtSearch.Name = "txtSearch";
             this.txtSearch.Size = new System.Drawing.Size(500, 20);
             this.txtSearch.TabIndex = 1;
             this.txtSearch.TextChanged += new System.EventHandler(this.txtSearch_TextChanged);
-            //
+            // 
             // dataGridView1
-            //
+            // 
             this.dataGridView1.AllowUserToAddRows = false;
             this.dataGridView1.AllowUserToDeleteRows = false;
-            this.dataGridView1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
-            | System.Windows.Forms.AnchorStyles.Left)
+            this.dataGridView1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.dataGridView1.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
@@ -85,9 +85,9 @@
             this.dataGridView1.Size = new System.Drawing.Size(776, 280);
             this.dataGridView1.TabIndex = 2;
             this.dataGridView1.SelectionChanged += new System.EventHandler(this.dataGridView1_SelectionChanged);
-            //
+            // 
             // lblEng
-            //
+            // 
             this.lblEng.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblEng.AutoSize = true;
             this.lblEng.Location = new System.Drawing.Point(12, 342);
@@ -95,35 +95,35 @@
             this.lblEng.Size = new System.Drawing.Size(40, 13);
             this.lblEng.TabIndex = 3;
             this.lblEng.Text = "Англи:";
-            //
+            // 
             // txtEng
-            //
+            // 
             this.txtEng.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.txtEng.Location = new System.Drawing.Point(70, 339);
             this.txtEng.Name = "txtEng";
             this.txtEng.Size = new System.Drawing.Size(190, 20);
             this.txtEng.TabIndex = 4;
-            //
+            // 
             // lblRus
-            //
+            // 
             this.lblRus.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblRus.AutoSize = true;
             this.lblRus.Location = new System.Drawing.Point(275, 342);
             this.lblRus.Name = "lblRus";
-            this.lblRus.Size = new System.Drawing.Size(35, 13);
+            this.lblRus.Size = new System.Drawing.Size(36, 13);
             this.lblRus.TabIndex = 5;
             this.lblRus.Text = "Орос:";
-            //
+            // 
             // txtRus
-            //
+            // 
             this.txtRus.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.txtRus.Location = new System.Drawing.Point(320, 339);
             this.txtRus.Name = "txtRus";
             this.txtRus.Size = new System.Drawing.Size(190, 20);
             this.txtRus.TabIndex = 6;
-            //
+            // 
             // lblMon
-            //
+            // 
             this.lblMon.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.lblMon.AutoSize = true;
             this.lblMon.Location = new System.Drawing.Point(525, 342);
@@ -131,28 +131,28 @@
             this.lblMon.Size = new System.Drawing.Size(48, 13);
             this.lblMon.TabIndex = 7;
             this.lblMon.Text = "Монгол:";
-            //
+            // 
             // txtMon
-            //
+            // 
             this.txtMon.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.txtMon.Location = new System.Drawing.Point(585, 339);
             this.txtMon.Name = "txtMon";
             this.txtMon.Size = new System.Drawing.Size(203, 20);
             this.txtMon.TabIndex = 8;
-            //
+            // 
             // btnAdd
-            //
+            // 
             this.btnAdd.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnAdd.Location = new System.Drawing.Point(12, 380);
+            this.btnAdd.Location = new System.Drawing.Point(10, 380);
             this.btnAdd.Name = "btnAdd";
             this.btnAdd.Size = new System.Drawing.Size(100, 30);
             this.btnAdd.TabIndex = 9;
             this.btnAdd.Text = "Нэмэх";
             this.btnAdd.UseVisualStyleBackColor = true;
             this.btnAdd.Click += new System.EventHandler(this.btnAdd_Click);
-            //
+            // 
             // btnEdit
-            //
+            // 
             this.btnEdit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.btnEdit.Location = new System.Drawing.Point(118, 380);
             this.btnEdit.Name = "btnEdit";
@@ -161,9 +161,9 @@
             this.btnEdit.Text = "Засах";
             this.btnEdit.UseVisualStyleBackColor = true;
             this.btnEdit.Click += new System.EventHandler(this.btnEdit_Click);
-            //
+            // 
             // btnDelete
-            //
+            // 
             this.btnDelete.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.btnDelete.Location = new System.Drawing.Point(224, 380);
             this.btnDelete.Name = "btnDelete";
@@ -172,9 +172,9 @@
             this.btnDelete.Text = "Устгах";
             this.btnDelete.UseVisualStyleBackColor = true;
             this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
-            //
+            // 
             // btnClear
-            //
+            // 
             this.btnClear.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.btnClear.Location = new System.Drawing.Point(330, 380);
             this.btnClear.Name = "btnClear";
@@ -183,9 +183,9 @@
             this.btnClear.Text = "Цэвэрлэх";
             this.btnClear.UseVisualStyleBackColor = true;
             this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
-            //
+            // 
             // btnExit
-            //
+            // 
             this.btnExit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btnExit.Location = new System.Drawing.Point(688, 380);
             this.btnExit.Name = "btnExit";
@@ -194,9 +194,9 @@
             this.btnExit.Text = "Гарах";
             this.btnExit.UseVisualStyleBackColor = true;
             this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
-            //
+            // 
             // btnAbout
-            //
+            // 
             this.btnAbout.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
             this.btnAbout.Location = new System.Drawing.Point(582, 380);
             this.btnAbout.Name = "btnAbout";
@@ -205,9 +205,9 @@
             this.btnAbout.Text = "Тухай";
             this.btnAbout.UseVisualStyleBackColor = true;
             this.btnAbout.Click += new System.EventHandler(this.btnAbout_Click);
-            //
+            // 
             // btnRemember
-            //
+            // 
             this.btnRemember.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnRemember.Location = new System.Drawing.Point(582, 9);
             this.btnRemember.Name = "btnRemember";
@@ -216,9 +216,9 @@
             this.btnRemember.Text = "★ Санах";
             this.btnRemember.UseVisualStyleBackColor = true;
             this.btnRemember.Click += new System.EventHandler(this.btnRemember_Click);
-            //
+            // 
             // btnSavedList
-            //
+            // 
             this.btnSavedList.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.btnSavedList.Location = new System.Drawing.Point(688, 9);
             this.btnSavedList.Name = "btnSavedList";
@@ -227,9 +227,9 @@
             this.btnSavedList.Text = "Санасан үгс";
             this.btnSavedList.UseVisualStyleBackColor = true;
             this.btnSavedList.Click += new System.EventHandler(this.btnSavedList_Click);
-            //
+            // 
             // Form1
-            //
+            // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 425);
