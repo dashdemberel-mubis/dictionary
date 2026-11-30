@@ -10,7 +10,8 @@ namespace dictionary
     {
         // Хоёр өгөгдлийн сан exe-тэй нэг хавтаст байна (Ubuntu дээрх ~/toli-db-тэй адил):
         //   toli.db  -> words хүснэгт (үндсэн толь)
-        //   saved.db -> saved_words хүснэгт (санасан үгс)
+        //  saved.db -> saved_words хүснэгт (санасан үгс)
+
         private readonly string toliDb  = Path.Combine(Application.StartupPath, "toli.db");
         private readonly string savedDb = Path.Combine(Application.StartupPath, "saved.db");
 
