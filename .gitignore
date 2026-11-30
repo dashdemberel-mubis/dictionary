@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build гаралт
+bin/
+obj/
+
+# NuGet багцууд (VS нээхэд автоматаар сэргээгдэнэ)
+packages/
+
+# Inno Setup-ийн гаргасан суулгагч
+Output/
