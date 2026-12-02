@@ -5,7 +5,7 @@
 
 #define MyAppName "Dictionary"
 #define MyAppExe "dictionary.exe"
-#define BuildDir "dictionary\bin\Release"
+#define BuildDir "dictionary\bin\Release\net48"
 
 [Setup]
 AppId={{B3F1C2A4-6D5E-4F70-9A18-2C7D8E4B5A91}
