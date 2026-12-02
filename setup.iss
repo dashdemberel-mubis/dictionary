@@ -43,7 +43,7 @@ Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"; IconFilename: "{app
 Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"; IconFilename: "{app}\dict.ico"; Tasks: desktopicon
 
 [Tasks]
-Name: "desktopicon"; Description: "Ширээний холбоос үүсгэх"
+Name: "desktopicon"; Description: "Ширээний холбоос үүсгэх"; GroupDescription: "Нэмэлт холбоос:"; Flags: checkedonce
 
 [Run]
 Filename: "{app}\{#MyAppExe}"; Description: "Dictionary-г ажиллуулах"; Flags: nowait postinstall skipifsilent
