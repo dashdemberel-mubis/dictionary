@@ -4,6 +4,7 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net48</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>dict.ico</ApplicationIcon>
     <RootNamespace>dictionary</RootNamespace>
     <AssemblyName>dictionary</AssemblyName>
     <PlatformTarget>AnyCPU</PlatformTarget>

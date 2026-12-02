@@ -21,13 +21,15 @@ OutputBaseFilename=DictionarySetup
 Compression=lzma
 SolidCompression=yes
 WizardStyle=modern
-UninstallDisplayIcon={app}\{#MyAppExe}
+UninstallDisplayIcon={app}\dict.ico
+SetupIconFile=dictionary\dict.ico
 
 [Files]
 ; exe, dll болон SQLite-ийн x86/x64 хавтсууд
 Source: "{#BuildDir}\*"; DestDir: "{app}"; Excludes: "*.pdb,*.vshost.*,*.db"; Flags: ignoreversion recursesubdirs createallsubdirs
 ; өгөгдлийн сангууд: C:\Program Files\Dictionary\toli.db, saved.db
 ; onlyifdoesntexist — дахин суулгахад хэрэглэгчийн нэмсэн, санасан үгс дарагдахгүй
+Source: "dictionary\dict.ico"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#BuildDir}\toli.db"; DestDir: "{app}"; Flags: onlyifdoesntexist
 Source: "{#BuildDir}\saved.db"; DestDir: "{app}"; Flags: onlyifdoesntexist
 
@@ -37,11 +39,11 @@ Source: "{#BuildDir}\saved.db"; DestDir: "{app}"; Flags: onlyifdoesntexist
 Name: "{app}"; Permissions: users-modify
 
 [Icons]
-Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"
-Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"; Tasks: desktopicon
+Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"; IconFilename: "{app}\dict.ico"
+Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExe}"; IconFilename: "{app}\dict.ico"; Tasks: desktopicon
 
 [Tasks]
-Name: "desktopicon"; Description: "Ширээний холбоос үүсгэх"; Flags: unchecked
+Name: "desktopicon"; Description: "Ширээний холбоос үүсгэх"
 
 [Run]
 Filename: "{app}\{#MyAppExe}"; Description: "Dictionary-г ажиллуулах"; Flags: nowait postinstall skipifsilent
