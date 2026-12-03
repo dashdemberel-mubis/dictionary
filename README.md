@@ -34,6 +34,7 @@ git clone [repo-ийн хаяг]
 | [words] | [id, word, meaning] | [...] |
 
 ## Зохиогч
-M.IT23D***
+МЗБ-4   
+M.IT23D***   
 2026 он
 
